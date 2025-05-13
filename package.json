@@ -28,7 +28,7 @@
     "@chakra-ui/layout": "1.8.0",
     "@chakra-ui/pro-theme": "0.0.53",
     "@chakra-ui/provider": "1.7.14",
-    "@chakra-ui/react": "2.2.4",
+    "@chakra-ui/react": "2.9.0",
     "@chakra-ui/system": "1.12.1",
     "@chakra-ui/theme": "1.14.1",
     "@code-hike/mdx": "^0.7.4",
